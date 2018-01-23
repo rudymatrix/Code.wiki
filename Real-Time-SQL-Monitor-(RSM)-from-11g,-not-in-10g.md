@@ -1,5 +1,7 @@
 Related link: 
 http://www.echojb.com/flash/2016/10/11/231769.html
+
+
 https://oracle-base.com/articles/11g/real-time-sql-monitoring-11gr1
 
 --run it in command/sqlplus: type can be HTML,TEXT,ACTIVE
