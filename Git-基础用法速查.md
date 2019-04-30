@@ -5,7 +5,7 @@ https://yanhaijing.com/git/2014/11/01/my-git-note/
 https://www.bbsmax.com/A/WpdKPgqzVQ/
 
 此图来源于https://yanhaijing.com/git/2014/11/01/my-git-note/
-，如需删除，请联系。
+，如有侵权，删除请联系。
 ![Git](https://yanhaijing.com/blog/146.png)
 
 git status #获取状态 最好每次操作前运行
