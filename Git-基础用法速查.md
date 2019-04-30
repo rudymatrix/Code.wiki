@@ -29,6 +29,7 @@ git checkout -b test dev#基于dev新建test分支，并切换
 git branch -r#列出远端分支
 
 git branch -a#列出所有分支
+
 ----
 git diff master origin/master
 
